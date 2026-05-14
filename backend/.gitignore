@@ -1,0 +1,7 @@
+venv
+.env
+.coverage
+coverage.xml
+
+**/__pycache__
+
